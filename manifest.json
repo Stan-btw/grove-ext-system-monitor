@@ -1,0 +1,83 @@
+{
+  "schema_version": 2,
+  "id": "system-monitor",
+  "name": "System Monitor",
+  "description": "Live CPU, memory, storage, battery and network stats with graphs",
+  "version": "1.0.0",
+  "sdk_version": "^1.0.0",
+  "author": {
+    "name": "Stan",
+    "url": "https://github.com/Stan-btw"
+  },
+  "repository": "https://github.com/Stan-btw/grove-ext-system-monitor",
+  "category": "devops",
+  "icon": {
+    "lucide": "Activity",
+    "sfSymbol": "waveform.path.ecg",
+    "emoji": "📊"
+  },
+  "runtime": "host-esm",
+  "entry": "dist/entry.js",
+  "keywords": [
+    "system",
+    "monitor",
+    "cpu",
+    "memory",
+    "ram",
+    "battery",
+    "disk",
+    "storage",
+    "network",
+    "stats"
+  ],
+  "capabilities": [
+    "spawn_windows",
+    "dashboard_tab",
+    "system_metrics"
+  ],
+  "dashboard": {
+    "section": "devops",
+    "label": "System Monitor",
+    "order": 30,
+    "embedded": true,
+    "popoutWindowId": "system-monitor"
+  },
+  "launcher": {
+    "commands": [
+      {
+        "id": "open-system-monitor",
+        "title": "System Monitor",
+        "subtitle": "Live CPU, memory, storage & network stats",
+        "keywords": [
+          "system",
+          "monitor",
+          "cpu",
+          "memory",
+          "ram",
+          "battery",
+          "disk",
+          "network"
+        ],
+        "icon": {
+          "emoji": "📊"
+        },
+        "action": {
+          "type": "open_window",
+          "windowId": "system-monitor"
+        }
+      }
+    ]
+  },
+  "windows": [
+    {
+      "id": "system-monitor",
+      "label": "System Monitor",
+      "width": 980,
+      "height": 720,
+      "singleInstance": true
+    }
+  ],
+  "backend": {
+    "type": "none"
+  }
+}
